@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub CLI Connector Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🚀 GitHub CLI Connector</h1>
+            <p class="subtitle">Powerful GitHub automation and repository management</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>About This Demo</h2>
+            <p>This website was created entirely using the <strong>GitHub CLI connector</strong> to demonstrate its capabilities for repository creation, management, and deployment.</p>
+            <div class="stats">
+                <div class="stat-card">
+                    <span class="stat-number">1</span>
+                    <span class="stat-label">Command to Create</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Automated</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Possibilities</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <h2>Key Capabilities</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📦</div>
+                    <h3>Repository Management</h3>
+                    <p>Create, clone, delete, and manage repositories with simple commands</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔀</div>
+                    <h3>Pull Requests & Issues</h3>
+                    <p>Create and manage PRs, review code, and track issues programmatically</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>GitHub Actions</h3>
+                    <p>Trigger workflows, monitor CI/CD pipelines, and download artifacts</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Analytics & Data</h3>
+                    <p>Fetch commit history, contributor stats, and repository metrics</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔐</div>
+                    <h3>Secure Access</h3>
+                    <p>Authenticated access to private repositories and organization data</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>GitHub Pages</h3>
+                    <p>Deploy static websites directly from repositories</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="code-examples">
+            <h2>Quick Start Examples</h2>
+            
+            <div class="example">
+                <h3>Create a Repository</h3>
+                <pre><code>gh repo create my-project --private --description "My awesome project" --clone</code></pre>
+            </div>
+
+            <div class="example">
+                <h3>View Repository Details</h3>
+                <pre><code>gh repo view owner/repo --json name,description,stars,forks</code></pre>
+            </div>
+
+            <div class="example">
+                <h3>Create a Pull Request</h3>
+                <pre><code>gh pr create --title "Add new feature" --body "Description of changes"</code></pre>
+            </div>
+
+            <div class="example">
+                <h3>List Issues</h3>
+                <pre><code>gh issue list --state open --limit 10</code></pre>
+            </div>
+
+            <div class="example">
+                <h3>Clone All Repositories</h3>
+                <pre><code>gh repo list --limit 100 --json name | jq -r '.[].name' | xargs -I {} gh repo clone {}</code></pre>
+            </div>
+        </section>
+
+        <section class="deployment">
+            <h2>This Website's Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">1</div>
+                    <div class="timeline-content">
+                        <h4>Repository Created</h4>
+                        <p>Used <code>gh repo create</code> to initialize the repository</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">2</div>
+                    <div class="timeline-content">
+                        <h4>Content Added</h4>
+                        <p>Created HTML, CSS, and documentation files</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">3</div>
+                    <div class="timeline-content">
+                        <h4>Committed & Pushed</h4>
+                        <p>Staged changes and pushed to GitHub</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">4</div>
+                    <div class="timeline-content">
+                        <h4>GitHub Pages Enabled</h4>
+                        <p>Deployed as a live website via GitHub Pages</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <h2>Ready to Get Started?</h2>
+            <p>The GitHub CLI connector makes repository management and automation effortless.</p>
+            <div class="button-group">
+                <a href="https://cli.github.com/" class="button primary" target="_blank">Learn More</a>
+                <a href="https://github.com/MiAI-74/test-repo-demo" class="button secondary" target="_blank">View on GitHub</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Created with GitHub CLI Connector | February 2026</p>
+            <p>Repository: <a href="https://github.com/MiAI-74/test-repo-demo" target="_blank">MiAI-74/test-repo-demo</a></p>
+        </div>
+    </footer>
+</body>
+</html>
